@@ -3,7 +3,6 @@ import { HeroVideo } from "@/components/hero-video";
 import { FeatureStage } from "@/components/feature-stage";
 import { ScrollStatement } from "@/components/scroll-statement";
 import { CLOSER_LOOK, type CloserLookKey } from "@/lib/closer-look";
-import { LineupShowcase } from "@/components/lineup-showcase";
 import { GLASSES } from "@/lib/glasses";
 import { fmt } from "@/i18n/format";
 import { StickySteps } from "@/components/sticky-steps";
@@ -77,8 +76,10 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     brand: g.brand,
     tagline: dict.catalog[g.slug].tagline,
     bestFor: dict.catalog[g.slug].bestFor,
-    price: fmt(dict.common.perDay, { price: g.dailyUsd }),
-    href: localePath(lang, `/glasses/${g.slug}`),
+    dailyUsd: g.dailyUsd,
+    perDay: fmt(dict.common.perDay, { price: g.dailyUsd }),
+    detailHref: localePath(lang, `/glasses/${g.slug}`),
+    bookHref: localePath(lang, `/book?model=${g.slug}`),
     photo: PRODUCT_IMAGES[g.slug],
   }));
 
@@ -139,7 +140,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         items={stageItems}
       />
 
-      {/* The five pairs */}
+      {/* The five pairs and what they cost: choose a pair and the days in one place */}
       <section
         aria-labelledby="lineup-title"
         className="mx-auto max-w-[1440px] px-margin pt-section"
@@ -169,7 +170,24 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             </Link>
           </div>
         </div>
-        <LineupShowcase items={lineup} />
+        <PriceCalculator
+          items={lineup}
+          t={t}
+          dayLabels={{ day: dict.book.day, days: dict.book.days }}
+          detailsLabel={dict.glassesPage.details}
+        />
+        <div className="mt-12 grid gap-4 lg:grid-cols-12">
+          <p className="max-w-[60ch] lg:col-span-7">{t.priceBody}</p>
+          <Link
+            href={localePath(lang, "/policy")}
+            className="link inline-flex min-h-12 items-center font-medium lg:col-span-4 lg:col-start-9"
+          >
+            {dict.policy.link}{" "}
+            <span className="arrow ml-2" aria-hidden="true">
+              →
+            </span>
+          </Link>
+        </div>
       </section>
 
       {/* How it works */}
@@ -217,48 +235,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </ParallaxBand>
       </section>
-
-      {/* Price */}
-      <div className="bg-surface">
-        <section
-          aria-labelledby="price-title"
-          className="mx-auto max-w-[1440px] px-margin py-section"
-        >
-          <div className="mb-12 grid gap-6 lg:grid-cols-12 lg:items-end">
-            <h2
-              id="price-title"
-              className="display text-display lg:col-span-7"
-              data-reveal
-            >
-              {t.calcTitle}
-            </h2>
-            <p
-              className="text-lead lg:col-span-4 lg:col-start-9"
-              data-reveal
-              style={d(90)}
-            >
-              {t.calcBody}
-            </p>
-          </div>
-          <PriceCalculator
-            lang={lang}
-            t={t}
-            dayLabels={{ day: dict.book.day, days: dict.book.days }}
-          />
-          <div className="mt-12 grid gap-4 lg:grid-cols-12">
-            <p className="max-w-[60ch] lg:col-span-7">{t.priceBody}</p>
-            <Link
-              href={localePath(lang, "/policy")}
-              className="link inline-flex min-h-12 items-center font-medium lg:col-span-4 lg:col-start-9"
-            >
-              {dict.policy.link}{" "}
-              <span className="arrow ml-2" aria-hidden="true">
-                →
-              </span>
-            </Link>
-          </div>
-        </section>
-      </div>
 
       {/* FAQ */}
       <section

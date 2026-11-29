@@ -100,7 +100,6 @@ const ko: Dictionary = {
     compare: "다섯 모델 비교하기",
     bandLine: "메뉴도 간판도, 귓가에서.",
     bandBody: "저녁 7시 광장시장, 아침 9시 궁궐, 막차까지. 걸으면서 물어보면 됩니다.",
-    calcTitle: "내 여행은 얼마일까요?",
     calcBody: "글래스와 대여 일수를 고르세요. 받는 날과 반납하는 날 모두 포함합니다.",
     calcGlasses: "글래스",
     calcDays: "일수",
