@@ -3,7 +3,9 @@ import { HeroVideo } from "@/components/hero-video";
 import { FeatureStage } from "@/components/feature-stage";
 import { ScrollStatement } from "@/components/scroll-statement";
 import { CLOSER_LOOK, type CloserLookKey } from "@/lib/closer-look";
-import { ProductRail } from "@/components/product-rail";
+import { LineupShowcase } from "@/components/lineup-showcase";
+import { GLASSES } from "@/lib/glasses";
+import { fmt } from "@/i18n/format";
 import { StickySteps } from "@/components/sticky-steps";
 import { ParallaxBand } from "@/components/parallax-band";
 import { PriceCalculator } from "@/components/price-calculator";
@@ -69,6 +71,17 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     photo: CLOSER_LOOK[STAGE_MODEL]![key],
   }));
 
+  const lineup = GLASSES.map((g) => ({
+    slug: g.slug,
+    name: g.name.replace(/^(Ray-Ban|Oakley) Meta /, ""),
+    brand: g.brand,
+    tagline: dict.catalog[g.slug].tagline,
+    bestFor: dict.catalog[g.slug].bestFor,
+    price: fmt(dict.common.perDay, { price: g.dailyUsd }),
+    href: localePath(lang, `/glasses/${g.slug}`),
+    photo: PRODUCT_IMAGES[g.slug],
+  }));
+
   return (
     <>
       <HeroVideo lang={lang} t={dict.hero} />
@@ -82,7 +95,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           <ScrollStatement
             phrases={t.statement}
             joiner={lang === "ko" || lang === "en" ? " " : ""}
-            className={`display mx-auto max-w-[24ch] text-balance text-center text-[clamp(2rem,1.1rem+4.2vw,5rem)] leading-[1.16] ${lang === "ko" ? "break-keep" : ""}`}
+            className={`display mx-auto max-w-[26ch] text-balance text-center text-[clamp(1.5rem,1.05rem+1.7vw,2.75rem)] leading-[1.3] ${lang === "ko" ? "break-keep" : ""}`}
           />
           <h2
             className="display mx-auto mt-section max-w-[18ch] text-center text-display"
@@ -156,7 +169,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             </Link>
           </div>
         </div>
-        <ProductRail lang={lang} dict={dict} />
+        <LineupShowcase items={lineup} />
       </section>
 
       {/* How it works */}
