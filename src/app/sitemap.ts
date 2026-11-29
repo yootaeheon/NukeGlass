@@ -5,7 +5,7 @@ import { siteUrl } from "@/lib/site-url";
 
 // Public pages only, once per language, each pointing at its translations.
 // Booking, sign-in and admin pages are left out: they are noindex.
-const PATHS = ["/", "/glasses", ...GLASSES.map((g) => `/glasses/${g.slug}`), "/policy"];
+const PATHS = ["/", "/glasses", ...GLASSES.map((g) => `/glasses/${g.slug}`), "/guide", "/policy"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = siteUrl();

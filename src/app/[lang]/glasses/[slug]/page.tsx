@@ -262,6 +262,15 @@ export default async function GlassesDetail({
               </li>
             ))}
           </ol>
+          <Link
+            href={localePath(lang, "/guide")}
+            className="link mt-10 inline-flex min-h-12 items-center font-medium"
+          >
+            {dict.pairing.detailLink}{" "}
+            <span className="arrow ml-2" aria-hidden="true">
+              →
+            </span>
+          </Link>
         </div>
       </section>
 
