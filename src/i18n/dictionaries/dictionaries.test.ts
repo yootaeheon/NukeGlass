@@ -9,15 +9,23 @@ import zhTw from "./zh-tw";
 function shape(value: unknown): unknown {
   if (Array.isArray(value)) return value.map(shape);
   if (value && typeof value === "object") {
-    return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, shape(v)]));
+    return Object.fromEntries(
+      Object.entries(value).map(([k, v]) => [k, shape(v)]),
+    );
   }
   return typeof value;
 }
 
-function placeholders(value: unknown, path = "", out: Record<string, string[]> = {}) {
-  if (typeof value === "string") out[path] = (value.match(/\{\w+\}/g) ?? []).sort();
+function placeholders(
+  value: unknown,
+  path = "",
+  out: Record<string, string[]> = {},
+) {
+  if (typeof value === "string")
+    out[path] = (value.match(/\{\w+\}/g) ?? []).sort();
   else if (value && typeof value === "object")
-    for (const [k, v] of Object.entries(value)) placeholders(v, `${path}.${k}`, out);
+    for (const [k, v] of Object.entries(value))
+      placeholders(v, `${path}.${k}`, out);
   return out;
 }
 

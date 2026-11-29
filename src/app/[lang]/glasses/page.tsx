@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import { ThemedImage } from "@/components/themed-image";
 import Link from "next/link";
 import { GLASSES, type Glasses } from "@/lib/glasses";
 import { PRODUCT_IMAGES } from "@/lib/media";
@@ -53,7 +53,7 @@ export default async function GlassesPage({ params }: PageProps<"/[lang]/glasses
             <li key={g.slug}>
               <a
                 href={`#${g.slug}`}
-                className="rounded-full inline-flex min-h-11 items-center bg-surface px-4 transition-colors hover:bg-ink hover:text-white"
+                className="rounded-full inline-flex min-h-11 items-center bg-surface px-4 transition-colors hover:bg-ink hover:text-bg"
               >
                 {g.name.replace(/ \(Gen 2\)$/, "")}
               </a>
@@ -75,7 +75,7 @@ export default async function GlassesPage({ params }: PageProps<"/[lang]/glasses
                 tabIndex={-1}
                 aria-hidden="true"
               >
-                <Image src={PRODUCT_IMAGES[g.slug].src} alt="" fill sizes="(min-width: 1024px) 58vw, 100vw" className="object-cover" />
+                <ThemedImage photo={PRODUCT_IMAGES[g.slug]} alt="" fill sizes="(min-width: 1024px) 58vw, 100vw" className="object-cover" />
               </Link>
               <div className={`lg:col-span-4 ${flip ? "lg:order-1 lg:col-start-1" : "lg:col-start-9"}`}>
                 <h2 id={`${g.slug}-name`} className="head text-[clamp(2rem,1.5rem+1.8vw,3.25rem)]" data-reveal>
@@ -124,7 +124,7 @@ export default async function GlassesPage({ params }: PageProps<"/[lang]/glasses
                   {GLASSES.map((g) => (
                     <th key={g.slug} scope="col" className="px-4 pb-4 align-bottom font-medium">
                       <span className="rounded-xl relative mb-3 block aspect-[3/2] overflow-hidden bg-product">
-                        <Image src={PRODUCT_IMAGES[g.slug].src} alt="" fill sizes="180px" className="object-cover" />
+                        <ThemedImage photo={PRODUCT_IMAGES[g.slug]} alt="" fill sizes="180px" className="object-cover" />
                       </span>
                       {g.name.replace(/^(Ray-Ban|Oakley) Meta /, "")}
                     </th>

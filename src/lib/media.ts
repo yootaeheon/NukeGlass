@@ -9,6 +9,8 @@ export type Photo = {
   src: string;
   width: number;
   height: number;
+  /** The same picture on a dark ground, shown in the dark theme */
+  dark?: string;
   /** Set for found photographs: shown in the footer credits */
   credit?: { title: string; by: string; licence: string; page: string };
 };
@@ -102,6 +104,11 @@ export const SCENES = {
   bukchonWalk: { src: "/scenes/bukchon-walk.jpg", width: 1536, height: 864 },
   pairPhone: { src: "/scenes/pair-phone.jpg", width: 1024, height: 1024 },
   returnDesk: { src: "/scenes/return-desk.jpg", width: 1024, height: 1024 },
+  // Stills from the hero film, for "moments" on the home page
+  momentDirections: { src: "/scenes/moment-directions.jpg", width: 1600, height: 900 },
+  momentTouch: { src: "/scenes/moment-touch.jpg", width: 1600, height: 900 },
+  momentAsk: { src: "/scenes/moment-ask.jpg", width: 1600, height: 900 },
+  momentCall: { src: "/scenes/moment-call.jpg", width: 1600, height: 900 },
 } satisfies Record<string, Photo>;
 
 /** Home hero film (AI-generated with Higgsfield, silent, no captions): a traveller in Seoul wearing the glasses */
@@ -114,11 +121,11 @@ export const HERO_VIDEO = {
 
 /** Illustrative product renders (AI-generated), one per model, on the --product ground */
 export const PRODUCT_IMAGES: Record<GlassesSlug, Photo> = {
-  "ray-ban-meta-wayfarer": { src: "/products/ray-ban-meta-wayfarer.jpg", width: 1536, height: 1024 },
-  "ray-ban-meta-skyler": { src: "/products/ray-ban-meta-skyler.jpg", width: 1536, height: 1024 },
-  "ray-ban-meta-blayzer-optics": { src: "/products/ray-ban-meta-blayzer-optics.jpg", width: 1536, height: 1024 },
-  "oakley-meta-hstn": { src: "/products/oakley-meta-hstn.jpg", width: 1536, height: 1024 },
-  "oakley-meta-vanguard": { src: "/products/oakley-meta-vanguard.jpg", width: 1536, height: 1024 },
+  "ray-ban-meta-wayfarer": { src: "/products/ray-ban-meta-wayfarer.jpg", dark: "/products/ray-ban-meta-wayfarer.dark.jpg", width: 1536, height: 1024 },
+  "ray-ban-meta-skyler": { src: "/products/ray-ban-meta-skyler.jpg", dark: "/products/ray-ban-meta-skyler.dark.jpg", width: 1536, height: 1024 },
+  "ray-ban-meta-blayzer-optics": { src: "/products/ray-ban-meta-blayzer-optics.jpg", dark: "/products/ray-ban-meta-blayzer-optics.dark.jpg", width: 1536, height: 1024 },
+  "oakley-meta-hstn": { src: "/products/oakley-meta-hstn.jpg", dark: "/products/oakley-meta-hstn.dark.jpg", width: 1536, height: 1024 },
+  "oakley-meta-vanguard": { src: "/products/oakley-meta-vanguard.jpg", dark: "/products/oakley-meta-vanguard.dark.jpg", width: 1536, height: 1024 },
 };
 
 export const LICENCE_URLS: Record<string, string> = {
