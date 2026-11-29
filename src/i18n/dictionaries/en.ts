@@ -121,7 +121,6 @@ const en = {
     compare: "Compare all five",
     bandLine: "Every menu, every sign, in your ear.",
     bandBody: "Gwangjang Market at seven, a palace at nine, the last train home. Ask as you go.",
-    calcTitle: "What your trip costs",
     calcBody: "Choose a pair and the number of days. Pick-up and return day both count.",
     calcGlasses: "Glasses",
     calcDays: "Days",

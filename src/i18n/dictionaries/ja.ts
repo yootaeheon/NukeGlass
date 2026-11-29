@@ -119,7 +119,6 @@ const ja: Dictionary = {
     compare: "5モデルを比較",
     bandLine: "メニューも看板も、耳もとで。",
     bandBody: "7時の広蔵市場、9時の王宮、最終電車まで。歩きながら聞くだけ。",
-    calcTitle: "旅の料金を計算",
     calcBody: "グラスと日数を選んでください。受け取り日と返却日も含みます。",
     calcGlasses: "グラス",
     calcDays: "日数",

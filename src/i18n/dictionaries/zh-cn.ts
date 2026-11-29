@@ -103,7 +103,6 @@ const zhCn: Dictionary = {
     compare: "比较五款",
     bandLine: "菜单和招牌，都在耳边。",
     bandBody: "晚上七点的广藏市场，早上九点的宫殿，直到末班车。边走边问就好。",
-    calcTitle: "算算旅程费用",
     calcBody: "选择眼镜和天数。取货日和归还日都计算在内。",
     calcGlasses: "眼镜",
     calcDays: "天数",
