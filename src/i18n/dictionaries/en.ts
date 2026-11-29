@@ -10,6 +10,7 @@ const en = {
   nav: {
     glasses: "Glasses",
     how: "How it works",
+    guide: "Pairing guide",
     faq: "FAQ",
     myBooking: "My booking",
     book: "Book glasses",
@@ -498,7 +499,6 @@ const en = {
     body: "Yes. Vanguard is rated IP67 against water and dust. Rinse with fresh water and dry before you return it.",
   },
   pairing: {
-    nav: "Pairing guide",
     metaTitle: "Pair the glasses with your phone",
     metaDescription:
       "How to connect your rented AI glasses to the Meta AI app on your phone, in four steps.",

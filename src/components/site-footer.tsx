@@ -19,7 +19,7 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
     {
       title: f.help,
       links: [
-        { href: localePath(lang, "/guide"), label: dict.pairing.nav },
+        { href: localePath(lang, "/guide"), label: dict.nav.guide },
         { href: `${localePath(lang, "/")}#faq`, label: dict.nav.faq },
         { href: localePath(lang, "/policy"), label: dict.policy.link },
         { href: localePath(lang, "/bookings"), label: dict.nav.myBooking },

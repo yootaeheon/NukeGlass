@@ -9,6 +9,7 @@ const zhCn: Dictionary = {
   nav: {
     glasses: "眼镜",
     how: "使用流程",
+    guide: "连接指南",
     faq: "常见问题",
     myBooking: "我的预订",
     book: "立即预订",
@@ -466,7 +467,6 @@ const zhCn: Dictionary = {
     body: "没关系。Vanguard 具有 IP67 防水防尘等级。归还前请用清水冲洗并擦干。",
   },
   pairing: {
-    nav: "连接指南",
     metaTitle: "手机连接指南",
     metaDescription: "四个步骤，把租用的 AI 眼镜连接到手机上的 Meta AI 应用。",
     title: "与手机连接",

@@ -9,6 +9,7 @@ const ko: Dictionary = {
   nav: {
     glasses: "글래스",
     how: "이용 방법",
+    guide: "연결 매뉴얼",
     faq: "자주 묻는 질문",
     myBooking: "내 예약",
     book: "예약하기",
@@ -488,7 +489,6 @@ const ko: Dictionary = {
     body: "네. Vanguard는 IP67 방수·방진입니다. 반납 전에 맑은 물로 헹구고 말려 주세요.",
   },
   pairing: {
-    nav: "연결 매뉴얼",
     metaTitle: "휴대폰 연결 매뉴얼",
     metaDescription:
       "대여한 AI 글래스를 휴대폰의 Meta AI 앱과 연결하는 방법을 네 단계로 안내합니다.",

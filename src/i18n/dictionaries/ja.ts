@@ -9,6 +9,7 @@ const ja: Dictionary = {
   nav: {
     glasses: "グラス",
     how: "ご利用の流れ",
+    guide: "接続マニュアル",
     faq: "よくある質問",
     myBooking: "予約確認",
     book: "予約する",
@@ -490,7 +491,6 @@ const ja: Dictionary = {
     body: "はい。VanguardはIP67の防水・防塵です。返却前に真水で流して乾かしてください。",
   },
   pairing: {
-    nav: "接続マニュアル",
     metaTitle: "スマートフォンとの接続マニュアル",
     metaDescription:
       "レンタルしたAIグラスをスマートフォンのMeta AIアプリに接続する方法を4つの手順でご案内します。",

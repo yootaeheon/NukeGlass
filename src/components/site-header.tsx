@@ -26,6 +26,7 @@ export function SiteHeader({
   const links = [
     { href: localePath(lang, "/glasses"), label: nav.glasses },
     { href: `${localePath(lang, "/")}#how-it-works`, label: nav.how },
+    { href: localePath(lang, "/guide"), label: nav.guide },
     { href: `${localePath(lang, "/")}#faq`, label: nav.faq },
     { href: localePath(lang, "/bookings"), label: nav.myBooking },
   ];
@@ -105,7 +106,7 @@ export function SiteHeader({
         </Link>
         <nav
           aria-label={nav.menu}
-          className="hidden items-center gap-8 lg:flex"
+          className="hidden items-center gap-5 whitespace-nowrap lg:flex xl:gap-8"
         >
           {links.map((item) => (
             <Link
