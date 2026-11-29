@@ -167,6 +167,35 @@ export default async function GlassesDetail({
         />
       )}
 
+      {/* Specs */}
+      <section
+        aria-labelledby="specs-title"
+        className="mx-auto grid max-w-[1440px] gap-10 px-margin pt-section lg:grid-cols-12"
+      >
+        <h2
+          id="specs-title"
+          className="display text-[clamp(2.25rem,1.4rem+3vw,4.5rem)] lg:col-span-5"
+          data-reveal
+        >
+          {t.specsTitle}
+        </h2>
+        <table className="w-full border-collapse text-left lg:col-span-6 lg:col-start-7">
+          <tbody>
+            {specs.map(([key, value]) => (
+              <tr key={key}>
+                <th
+                  scope="row"
+                  className="w-1/3 border-b border-line/40 py-5 pr-6 font-normal text-muted"
+                >
+                  {dict.specLabels[key]}
+                </th>
+                <td className="border-b border-line/40 py-5">{value}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+
       {/* What it does in Seoul */}
       <section
         aria-labelledby="features-title"
@@ -210,36 +239,6 @@ export default async function GlassesDetail({
           ))}
         </div>
       </section>
-
-      {/* Specs */}
-      <section
-        aria-labelledby="specs-title"
-        className="mx-auto grid max-w-[1440px] gap-10 px-margin pt-section lg:grid-cols-12"
-      >
-        <h2
-          id="specs-title"
-          className="display text-[clamp(2.25rem,1.4rem+3vw,4.5rem)] lg:col-span-5"
-          data-reveal
-        >
-          {t.specsTitle}
-        </h2>
-        <table className="w-full border-collapse text-left lg:col-span-6 lg:col-start-7">
-          <tbody>
-            {specs.map(([key, value]) => (
-              <tr key={key}>
-                <th
-                  scope="row"
-                  className="w-1/3 border-b border-line/40 py-5 pr-6 font-normal text-muted"
-                >
-                  {dict.specLabels[key]}
-                </th>
-                <td className="border-b border-line/40 py-5">{value}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </section>
-
       {/* Guide */}
       <section aria-labelledby="guide-title" className="mt-section bg-surface">
         <div className="mx-auto max-w-[1440px] px-margin py-section">
