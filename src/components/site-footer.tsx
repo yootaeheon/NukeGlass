@@ -19,6 +19,7 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
     {
       title: f.help,
       links: [
+        { href: localePath(lang, "/guide"), label: dict.pairing.nav },
         { href: `${localePath(lang, "/")}#faq`, label: dict.nav.faq },
         { href: localePath(lang, "/policy"), label: dict.policy.link },
         { href: localePath(lang, "/bookings"), label: dict.nav.myBooking },
@@ -32,17 +33,27 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <p className="max-w-[44ch] text-lead">{f.about}</p>
-            <a href={`mailto:${CONTACT_EMAIL}`} className="mt-8 inline-flex min-h-12 items-center text-lead underline">
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className="mt-8 inline-flex min-h-12 items-center text-lead underline"
+            >
               {CONTACT_EMAIL}
             </a>
           </div>
           {columns.map((c) => (
-            <nav key={c.title} aria-label={c.title} className="lg:col-span-2 lg:first-of-type:col-start-8">
+            <nav
+              key={c.title}
+              aria-label={c.title}
+              className="lg:col-span-2 lg:first-of-type:col-start-8"
+            >
               <h2 className="text-small text-field-dark-muted">{c.title}</h2>
               <ul className="mt-4 space-y-1">
                 {c.links.map((l) => (
                   <li key={l.href}>
-                    <Link href={l.href} className="inline-flex min-h-11 items-center hover:underline">
+                    <Link
+                      href={l.href}
+                      className="inline-flex min-h-11 items-center hover:underline"
+                    >
                       {l.label}
                     </Link>
                   </li>
@@ -52,7 +63,10 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
           ))}
         </div>
 
-        <p aria-hidden="true" className="brand-mark mt-24 select-none whitespace-nowrap text-[clamp(3.5rem,19.5vw,18rem)] leading-[0.8] tracking-[-0.04em]">
+        <p
+          aria-hidden="true"
+          className="brand-mark mt-24 select-none whitespace-nowrap text-[clamp(3.5rem,19.5vw,18rem)] leading-[0.8] tracking-[-0.04em]"
+        >
           NukeGlass
         </p>
 
@@ -62,16 +76,26 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
             <p>{f.illustrative}</p>
           </div>
           <details className="max-w-[640px]">
-            <summary className="inline-flex min-h-11 items-center underline">{f.credits}</summary>
+            <summary className="inline-flex min-h-11 items-center underline">
+              {f.credits}
+            </summary>
             <p className="mt-2">{f.modified}</p>
             <ul className="mt-2 space-y-1">
               {PHOTO_CREDITS.map((c) => (
                 <li key={c.page}>
-                  <a href={c.page} className="hover:underline" rel="noopener noreferrer">
+                  <a
+                    href={c.page}
+                    className="hover:underline"
+                    rel="noopener noreferrer"
+                  >
                     {c.title}
                   </a>{" "}
                   · {c.by} ·{" "}
-                  <a href={LICENCE_URLS[c.licence]} className="hover:underline" rel="noopener noreferrer">
+                  <a
+                    href={LICENCE_URLS[c.licence]}
+                    className="hover:underline"
+                    rel="noopener noreferrer"
+                  >
                     {c.licence}
                   </a>
                 </li>
