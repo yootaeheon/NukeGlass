@@ -29,7 +29,7 @@ const ja: Dictionary = {
     help: "サポート",
     credits: "写真クレジット",
     modified: "写真はサイト用にトリミング・縮小しています。",
-    illustrative: "製品・シーン画像のグラスと人物はイメージです。",
+    illustrative: "製品・シーン画像と映像のグラスと人物は、AIで作成したイメージです。",
   },
   common: {
     perDay: "1日 ${price}",
@@ -46,7 +46,7 @@ const ja: Dictionary = {
     play: "動画を再生",
     srDescription:
       "グラスをかけた旅行者のソウルでの一日を描いた短い映像：宮殿で写真を撮り、韓屋の路地で道案内を聞き、屋台で食べ物について尋ね、電車で音量を上げ、川辺でハンズフリー通話をし、グラスを充電ケースに入れる様子。",
-    videoNote: "イメージ映像です。",
+    videoNote: "AIで作成したイメージ映像です。グラスに画面はなく、答えは音声で届きます。",
   },
   home: {
     statement: [
@@ -197,7 +197,7 @@ const ja: Dictionary = {
         },
         ask: {
           label: "Meta AIに聞く",
-          body: "「Hey Meta, look and tell me what this is.」と話しかけると、グラスが前を見て耳元で答えます。宮殿の案内板、店の看板、博物館の説明などに。スマートフォンのデータ通信かWi-Fiが必要です。読み取れる言語はお渡し前に確認し、当日お伝えします。",
+          body: "「Hey Meta, look and tell me what this is.」と話しかけると、グラスが前を見て耳元で答えます。Meta AIが読める言語・答える言語は随時変わるため、お渡し前に全台で確認し、当日使える機能をご案内します。スマートフォンのデータ通信かWi-Fiが必要です。",
           alt: "正面から見たグラス。フレームの角の小さなライトが白く点灯している",
         },
         audio: {
@@ -234,7 +234,7 @@ const ja: Dictionary = {
         },
         ask: {
           label: "Meta AIに聞く",
-          body: "「Hey Meta, look and tell me what this is.」と話しかけると、グラスが前を見て耳元で答えます。宮殿の案内板、店の看板、博物館の説明などに。スマートフォンのデータ通信かWi-Fiが必要です。読み取れる言語はお渡し前に確認し、当日お伝えします。",
+          body: "「Hey Meta, look and tell me what this is.」と話しかけると、グラスが前を見て耳元で答えます。Meta AIが読める言語・答える言語は随時変わるため、お渡し前に全台で確認し、当日使える機能をご案内します。スマートフォンのデータ通信かWi-Fiが必要です。",
           alt: "正面から見たグラス。フレームの角の小さなライトが白く点灯している",
         },
         audio: {
@@ -271,7 +271,7 @@ const ja: Dictionary = {
         },
         ask: {
           label: "Meta AIに聞く",
-          body: "「Hey Meta, look and tell me what this is.」と話しかけると、グラスが前を見て耳元で答えます。宮殿の案内板、店の看板、博物館の説明などに。スマートフォンのデータ通信かWi-Fiが必要です。読み取れる言語はお渡し前に確認し、当日お伝えします。",
+          body: "「Hey Meta, look and tell me what this is.」と話しかけると、グラスが前を見て耳元で答えます。Meta AIが読める言語・答える言語は随時変わるため、お渡し前に全台で確認し、当日使える機能をご案内します。スマートフォンのデータ通信かWi-Fiが必要です。",
           alt: "正面から見たグラス。フレームの角の小さなライトが白く点灯している",
         },
         audio: {
@@ -308,7 +308,7 @@ const ja: Dictionary = {
         },
         ask: {
           label: "Meta AIに聞く",
-          body: "「Hey Meta, look and tell me what this is.」と話しかけると、グラスが前を見て耳元で答えます。宮殿の案内板、店の看板、博物館の説明などに。スマートフォンのデータ通信かWi-Fiが必要です。読み取れる言語はお渡し前に確認し、当日お伝えします。",
+          body: "「Hey Meta, look and tell me what this is.」と話しかけると、グラスが前を見て耳元で答えます。Meta AIが読める言語・答える言語は随時変わるため、お渡し前に全台で確認し、当日使える機能をご案内します。スマートフォンのデータ通信かWi-Fiが必要です。",
           alt: "正面から見たグラス。フレームの角の小さなライトが白く点灯している",
         },
         audio: {
@@ -345,7 +345,7 @@ const ja: Dictionary = {
         },
         ask: {
           label: "Meta AIに聞く",
-          body: "「Hey Meta, look and tell me what this is.」と話しかけると、グラスが前を見て耳元で答えます。宮殿の案内板、店の看板、博物館の説明などに。スマートフォンのデータ通信かWi-Fiが必要です。読み取れる言語はお渡し前に確認し、当日お伝えします。",
+          body: "「Hey Meta, look and tell me what this is.」と話しかけると、グラスが前を見て耳元で答えます。Meta AIが読める言語・答える言語は随時変わるため、お渡し前に全台で確認し、当日使える機能をご案内します。スマートフォンのデータ通信かWi-Fiが必要です。",
           alt: "正面から見たグラス。カメラ横の小さなライトが白く点灯している",
         },
         audio: {
